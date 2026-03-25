@@ -1,0 +1,14 @@
+build/
+install/
+log/
+dist/
+tmp/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
